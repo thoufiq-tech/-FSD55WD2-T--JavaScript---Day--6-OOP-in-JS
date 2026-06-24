@@ -99,4 +99,67 @@ let c3 = new Circle(2.5, "blue");
 console.log(c3.toString());
 console.log("Area:", c3.getArea());
 console.log("Circumference:", c3.getCircumference());
+
+
+---------------------------------------------------------------------------------------------
+
+```javascript
+class Person {
+    constructor(firstName, lastName, age, gender, city, country) {
+        this.firstName = firstName;
+        this.lastName = lastName;
+        this.age = age;
+        this.gender = gender;
+        this.city = city;
+        this.country = country;
+    }
+
+    getFullName() {
+        return this.firstName + " " + this.lastName;
+    }
+
+    displayDetails() {
+        console.log("Full Name:", this.getFullName());
+        console.log("Age:", this.age);
+        console.log("Gender:", this.gender);
+        console.log("City:", this.city);
+        console.log("Country:", this.country);
+    }
+}
+
+// Create Person Object
+let person1 = new Person(
+    "Thoufiq",
+    "Ahmed",
+    28,
+    "Male",
+    "Dubai",
+    "UAE"
+);
+
+// Display Details
+person1.displayDetails();
+```
+----------------------------------------------------
+
+```javascript
+class UberPriceCalculator {
+    constructor(baseFare, costPerKm) {
+        this.baseFare = baseFare;
+        this.costPerKm = costPerKm;
+    }
+
+    calculateFare(distance) {
+        return this.baseFare + (distance * this.costPerKm);
+    }
+}
+
+// Create an Uber ride
+let ride = new UberPriceCalculator(5, 2);
+
+// Calculate fare for 10 km
+let fare = ride.calculateFare(10);
+
+console.log("Distance: 10 km");
+console.log("Total Fare: AED", fare);
 ```
